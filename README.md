@@ -58,9 +58,10 @@ technologies.
 
 | Record | Link |
 |---|---|
-| Granted patent **MX 321931 B** (IMPI, Gazette of July 2014) | [SIGA — IMPI](https://siga.impi.gob.mx/newSIGA/content/common/principal.jsf) (search: holder "Guevara Ayala") |
-| Application **MX/a/2011/004362**, filed 2011-04-26 | [IMPI electronic file (ViDoc)](https://vidoc.impi.gob.mx/visor?usr=SIGA&texp=SI&tdoc=E&id=MX/a/2011/004362) |
-| Published application **MX2011004362 (A)**, English abstract | [Espacenet (European Patent Office)](https://worldwide.espacenet.com/patent/search?q=pn%3DMX2011004362A) |
+| Granted patent **MX 321931 B** (IMPI, Gazette of July 2014) | IMPI public search (SIGA): search for `MX/a/2011/004362` or holder "Guevara Ayala" |
+| Application **MX/a/2011/004362**, filed 2011-04-26 | Same IMPI record (SIGA) |
+| Published application **MX2011004362 (A)**, 2012-10-26, English abstract | [Espacenet (European Patent Office)](https://worldwide.espacenet.com/patent/search/family/047831156/publication/MX2011004362A?q=pn%3DMX2011004362A) |
+| Same publication, bibliographic record in Spanish | [LATIPAT — Espacenet Latin America](https://lp.espacenet.com/publicationDetails/biblio?DB=lp.espacenet.com&II=0&ND=3&adjacent=true&locale=es_LP&FT=D&date=20121026&CC=MX&NR=2011004362A&KC=A) |
 
 Official title: *Electromechanical device for receiving coins and displaying multimedia data and information based
 on the user requests and using solar energy.*
